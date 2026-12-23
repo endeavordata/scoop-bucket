@@ -1,19 +1,19 @@
 {
-    "version": "0.142.0",
+    "version": "0.143.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/endeavordata/homebrew-tap/releases/download/v0.142.0/convoy_0.142.0_windows_amd64.zip",
+            "url": "https://github.com/endeavordata/homebrew-tap/releases/download/v0.143.0/convoy_0.143.0_windows_amd64.zip",
             "bin": [
                 "convoy.exe"
             ],
-            "hash": "02855e69c3cf249a16bf89d1509f976f9285bfe6ef0c40a519108af8f98835db"
+            "hash": "e435a01ca659c103673bc2cf64be3abb1d1f086181e87020c800fa121b9dc388"
         },
         "arm64": {
-            "url": "https://github.com/endeavordata/homebrew-tap/releases/download/v0.142.0/convoy_0.142.0_windows_arm64.zip",
+            "url": "https://github.com/endeavordata/homebrew-tap/releases/download/v0.143.0/convoy_0.143.0_windows_arm64.zip",
             "bin": [
                 "convoy.exe"
             ],
-            "hash": "918c358878e5bec6c6df587c7fe0aced99a9cd9bb19326681c15a5f1e7495269"
+            "hash": "eab63087e41adad58c2edb77432cf9ddfd0a852da83716c6960eeed869bdb405"
         }
     },
     "homepage": "https://github.com/endeavordata/convoy",
